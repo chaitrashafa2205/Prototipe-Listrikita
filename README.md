@@ -3,6 +3,7 @@ Berikut adalah prototipe dari Listrikita, sebuah solusi untuk memprediksi dan me
 Dirancang untuk membantu pengguna dalam menghitung, memperkirakan, dan melakukan efisiensi penggunaan listrik.
 
 Tutorial Penggunaan dan Cara Kerja Listrikita : 
+
 Pertama, saat anda masuk ke halaman awal Listrikita, tekan saya siap/
 Kedua, setelah itu anda diberi pilihan antara pascabayar dan prabayar. Pilih salah satu sesuai metode yang anda pakai.
 Ketiga, anda akan diarahkan ke main menu Listrikita. Disana anda akan menemui dua fitur utama yang bisa anda gunakan.
