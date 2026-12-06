@@ -24,6 +24,7 @@ Hasil Total: menampilkan total biaya per bulan dan batang biaya tiap alat, diuru
 
 Saran Hemat: muncul untuk alat yang biayanya sudah melewati batas aman.
 
+
 Biaya alat per bulan	Tingkat	Warna
 
 Rp100.000 ke atas	Darurat	Merah
