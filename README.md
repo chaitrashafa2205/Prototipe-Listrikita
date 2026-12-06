@@ -11,19 +11,31 @@ Kedua, setelah itu anda diberi pilihan antara pascabayar dan prabayar. Pilih sal
 Ketiga, anda akan diarahkan ke main menu Listrikita. Disana anda akan menemui dua fitur utama yang bisa anda gunakan.
 
 1. Tab Kalkulator Listrik
+
 Tarif listrik: isi tarif per kWh sesuai golongan daya di tagihan atau token. Isian awal Rp1.444,70 hanya contoh (golongan 1.300 VA dan 2.200 VA). Golongan lain berbeda, misalnya 900 VA nonsubsidi Rp1.352.
+
 Metode pembayaran: pilih Prabayar (Token) atau Pascabayar (Bulanan). Pilihan ini mengganti label kolom kalibrasi.
+
 Kalibrasi (opsional): isi token yang dibeli atau tagihan bulan ini dalam rupiah. Hasil per alat lalu disesuaikan dengan pemakaian aktual.
+
 Alat listrik: isi nama alat, daya (watt), dan jam pakai per hari. Alat bisa ditambah dari katalog (AC, kipas, kulkas, dan lain-lain) atau diisi sendiri, dan dihapus dengan tombol ×. Jika wattnya tidak diketahui, lihat label di badan alat.
+
 Hasil Total: menampilkan total biaya per bulan dan batang biaya tiap alat, diurutkan dari yang paling boros.
+
 Saran Hemat: muncul untuk alat yang biayanya sudah melewati batas aman.
 
 Biaya alat per bulan	Tingkat	Warna
+
 Rp100.000 ke atas	Darurat	Merah
+
 Rp50.000 sampai di bawah Rp100.000	Penting	Kuning
+
 Rp25.000 sampai di bawah Rp50.000	Waspada	Hijau
+
 Di bawah Rp25.000	Aman	Tidak ada saran
+
 Tingkat turun otomatis saat jam pakai dikurangi. Kalau semua alat sudah aman, tidak ada saran yang ditampilkan.
+
 Simpan ke riwayat bulan ini: menyimpan total kWh bulan berjalan ke data prediksi.
 
 2. Tab Prediksi Bulan Depan
