@@ -4,6 +4,8 @@ Dirancang untuk membantu pengguna dalam menghitung, memperkirakan, dan melakukan
 
 Tutorial Penggunaan dan Cara Kerja Listrikita : 
 
+Important = Download semua file yang ada dan jadikan satu folder. HTML masih belum berfungsi pada mobile, hanya pc/laptop (In Development)
+
 Pertama, saat anda masuk ke halaman awal Listrikita, tekan saya siap/
 
 Kedua, setelah itu anda diberi pilihan antara pascabayar dan prabayar. Pilih salah satu sesuai metode yang anda pakai.
