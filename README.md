@@ -6,7 +6,7 @@ Tutorial Penggunaan dan Cara Kerja Listrikita :
 
 Important = Download semua file yang ada dan jadikan satu folder
 
-Installment Tutorial = Di repositori, klik tombol berwarna hijau bertuliskan code, lalu download ZIP dan ekstrak di file manager 
+Installment Tutorial = Di repositori, klik tombol berwarna hijau bertuliskan code, lalu download ZIP dan ekstrak di file explorer
 
 Pertama, saat anda masuk ke halaman awal Listrikita, tekan saya siap
 
